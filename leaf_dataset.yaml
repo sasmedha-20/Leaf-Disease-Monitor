@@ -1,0 +1,14 @@
+train: E:/New folder/train
+val: E:/New folder/test
+
+names:
+  0: bacterial_spot
+  1: early_blight
+  2: healthy
+  3: late_blight
+  4: leaf_mold
+  5: septoria_leaf_spot
+  6: spider_mites_two_spotted_spider_mite
+  7: target_spot
+  8: tomato_mosaic_virus
+  9: tomato_yellow_leaf_curl_virus
